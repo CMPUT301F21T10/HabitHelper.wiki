@@ -59,3 +59,7 @@ As a doer, I want to delete a habit of mine. (+Edit habit mockup)
 
 ![edit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/home%20screen2_edit.png)
 ![homescreen_delete](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/home%20screen3_delete.png)
+
+***
+
+## Habit Events
