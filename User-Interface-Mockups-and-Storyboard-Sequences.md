@@ -8,6 +8,8 @@ As a doer, I want to be uniquely identifiable in the system.
 ![sign_up](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/5.png)
 ![sign_up2](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/signup2.png)
 
+***
+
 ## Habits
 
 US 01.01.01 As a doer, I want to add a habit, giving it a brief title, reason, and date to start.
@@ -18,8 +20,6 @@ US 01.02.01 As a doer, I want a habit to have a plan for what days of the week i
 ![create_habit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/create%20habit.png)
 ![create_habit_filled](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/Create%20habit-filled.png)
 
-
-## Habits
 
 US 01.03.01
 As a doer, I want to view a given habit and its details.
@@ -36,7 +36,7 @@ As a doer, I want a habit title to be up to 20 characters and habit reason to be
 ### Edit habit mockup:
 ![EditHabit1](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/editHabit1.png)
 ![EditHabit2](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/editHabit2.png)
-
+***
 ### Home Screen mockup:
 US 01.08.01
 As a doer, I want to see a list of all my habits.
@@ -44,3 +44,18 @@ As a doer, I want to see a list of all my habits.
 US 01.09.01
 As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.
 ![HomeScreen1](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/home%20screen1.png)
+
+
+US 01.04.01
+As a doer, I want to edit the details of a habit of mine. (+Edit habit mockup)
+
+![HomeScreen1](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/home%20screen1.png)
+![edit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/home%20screen2_edit.png)
+
+
+
+US 01.05.01
+As a doer, I want to delete a habit of mine. (+Edit habit mockup)
+
+![edit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/home%20screen2_edit.png)
+![homescreen_delete](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/home%20screen3_delete.png)
