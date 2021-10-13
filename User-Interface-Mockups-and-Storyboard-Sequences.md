@@ -97,3 +97,8 @@ As a doer, I want to delete a habit event of mine.
 ![ViewHabitEvent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/ViewHabitEvent.png)
 ![EditedViewHabitEvent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/EditedViewHabitEvent.png)
 ![HabitEventScreenEdited](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventsScreenEdited.png)
+
+US 02.06.01 As a doer, I want to delete a habit event of mine.
+
+![HabitEventScreenEdited](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventsScreenEdited.png)
+![habitEventDeleted](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventDeleted.png)
