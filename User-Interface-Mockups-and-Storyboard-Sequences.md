@@ -75,6 +75,16 @@ As a doer, I want to denote a habit event when I have done a habit as planned.
 
 ![CreateHabitEvent_Dialog](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/createHabitEvent.png)
 
+US 02.02.01
+As a doer, I want a habit event to have an optional comment of up to 20 characters.
+
+US 02.03.01
+As a doer, I want a habit event to have an optional photograph to record what happened.
+
+![createHabit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/CreateHabitEventScreen.png)
+![createHabitFilled](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/CreateHabitEventCompleted.png)
+![habitEventCreated](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventsList.png)
+
 US 02.04.01
 As a doer, I want to view a given habit event and all its available details.
 
