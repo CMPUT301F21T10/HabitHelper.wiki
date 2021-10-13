@@ -62,9 +62,28 @@ As a doer, I want to delete a habit of mine. (+Edit habit mockup)
 
 US 01.07.01
 As a doer, I want to see what habits I need to do today.
+
 ![TodayHabit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/TodayHabit.png)
 
 
 ***
 
 ## Habit Events
+
+US 02.01.01
+As a doer, I want to denote a habit event when I have done a habit as planned.
+
+![CreateHabitEvent_Dialog](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/createHabitEvent.png)
+
+US 02.04.01
+As a doer, I want to view a given habit event and all its available details.
+
+US 02.05.01
+As a doer, I want to edit the details of a habit event of mine.
+
+US 02.06.01
+As a doer, I want to delete a habit event of mine.
+
+![ViewHabitEvent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/ViewHabitEvent.png)
+![EditedViewHabitEvent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/EditedViewHabitEvent.png)
+![HabitEventScreenEdited](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventsScreenEdited.png)
