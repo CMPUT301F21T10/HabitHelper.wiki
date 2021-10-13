@@ -81,6 +81,9 @@ As a doer, I want a habit event to have an optional comment of up to 20 characte
 US 02.03.01
 As a doer, I want a habit event to have an optional photograph to record what happened.
 
+US 06.01.01
+As a doer, I want to a habit event to have an optional location to record where it happened.
+
 ![createHabit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/CreateHabitEventScreen.png)
 ![createHabitFilled](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/CreateHabitEventCompleted.png)
 ![habitEventCreated](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventsList.png)
