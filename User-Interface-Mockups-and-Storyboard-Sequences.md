@@ -84,8 +84,8 @@ As a doer, I want a habit event to have an optional photograph to record what ha
 US 06.01.01
 As a doer, I want to a habit event to have an optional location to record where it happened.
 
-![createHabit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/CreateHabitEventScreen.png)
-![createHabitFilled](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/CreateHabitEventCompleted.png)
+![CreateHabitEventScreen](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/new-CreateHabitEventScreen.png)
+![CreateHabitEventPartiallyFilled](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/new-CreateHabitEventScreen2.png)
 ![habitEventCreated](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventsList.png)
 
 US 02.04.01
@@ -97,8 +97,7 @@ As a doer, I want to edit the details of a habit event of mine.
 US 02.06.01
 As a doer, I want to delete a habit event of mine.
 
-![ViewHabitEvent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/ViewHabitEvent.png)
-![EditedViewHabitEvent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/EditedViewHabitEvent.png)
+![ViewHabitEventDetails](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/new-ViewHabitEvent.png)
 ![HabitEventScreenEdited](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventsScreenEdited.png)
 
 US 02.06.01 As a doer, I want to delete a habit event of mine.
