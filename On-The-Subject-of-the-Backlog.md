@@ -1,0 +1,3 @@
+Regarding the deliverables for the halfway checkpoint, I have opted not to create individual backlog tasks for things like creating test cases or writing documentation, as this is not something that can be neatly ticked off, and it is not something that should be worked upon separately from the other tasks.
+
+I think it is critical to be continuously writing new tests for whatever part of the application a programmer is working on, and to be updating documentation continuously. It is the responsibility of everyone, and it is baked into each task by the nature of good programming.
