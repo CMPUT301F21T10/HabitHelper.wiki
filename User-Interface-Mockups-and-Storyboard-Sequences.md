@@ -99,6 +99,7 @@ US 02.05.01
 As a doer, I want to edit the details of a habit event of mine.
 
 ![ViewHabitEventDetails](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/new-ViewHabitEvent.png)
+![EditHabit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/new-EditedViewHabitEvent.png)
 ![HabitEventScreenEdited](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventsScreenEdited.png)
 
 US 02.06.01 As a doer, I want to delete a habit event of mine.
