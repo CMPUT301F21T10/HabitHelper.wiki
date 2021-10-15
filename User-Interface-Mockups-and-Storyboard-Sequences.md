@@ -106,3 +106,8 @@ US 02.06.01 As a doer, I want to delete a habit event of mine.
 
 ![HabitEventScreenEdited](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventsScreenEdited.png)
 ![habitEventDeleted](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/HabitEventDeleted.png)
+
+# Storyboard Sequence
+![Storyboard Sequence](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/LinkedMockups/storyboardSequence.png)
+
+A version that can be inspected further can be found <a href="https://app.moqups.com/8njZfmooQr/view/page/a1926f58a">here</a>.
