@@ -22,10 +22,19 @@ As a doer, I want to ask another doer to follow all their habits.
 ![NewUserProfile](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/Send%20Follow%20Request.PNG)
 ![Sent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/Friends%20Tab/5%20-%20Profile%20Page%2C%20Follow%20Request%20Sent.PNG)
 
+US 05.02.01
+As a doer, I want to grant or deny another doer permission to follow all my habits.
+
 ### Receiving Request:
 ![ReqAlert](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/New%20Follow%20Req.PNG)
 ![Accept_Decline](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/AcceptDecline%20Request.PNG)
 ![ViewingProf](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/AcceptDecline%20though%20profile.PNG)
+
+US 05.03.01
+As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.
+### Viewing Profiles:
+After tapping on "James" in the follower's List:
+![ViewingFollowing](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/Friends%20Tab/3%20-%20Profile%20Page%2C%20Follower.PNG)
 ***
 
 ## Habits
