@@ -12,6 +12,21 @@ As a doer, I want to be uniquely identifiable in the system.
 ![sign_up2](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/4.png)
 
 ***
+## Habit Sharing and Following
+US 05.01.01
+As a doer, I want to ask another doer to follow all their habits.
+
+### Sending Request:
+![MainSocialScreen](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/Viewing%20followers%20and%20following.PNG)
+![SearchingForUser](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/New%20Users%20List.PNG)
+![NewUserProfile](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/Send%20Follow%20Request.PNG)
+![Sent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/Friends%20Tab/5%20-%20Profile%20Page%2C%20Follow%20Request%20Sent.PNG)
+
+### Receiving Request:
+![ReqAlert](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/New%20Follow%20Req.PNG)
+![Accept_Decline](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/AcceptDecline%20Request.PNG)
+![ViewingProf](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/AcceptDecline%20though%20profile.PNG)
+***
 
 ## Habits
 
