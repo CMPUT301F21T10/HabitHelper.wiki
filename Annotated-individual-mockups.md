@@ -11,7 +11,6 @@ As a doer, I want to be uniquely identifiable in the system.
 
 ![sign_up2](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/AnnotatedMockups/4.png)
 
-
 ***
 
 ## Habits
