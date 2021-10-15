@@ -32,8 +32,7 @@ As a doer, I want to grant or deny another doer permission to follow all my habi
 
 US 05.03.01
 As a doer, I want to view the habits and visual indicators of the other doers I am granted to follow.
-### Viewing Profiles:
-After tapping on "James" in the follower's List:
+### Viewing Profiles, After tapping on "James" in the follower's List:
 ![ViewingFollowing](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/Friends%20Tab/3%20-%20Profile%20Page%2C%20Follower.PNG)
 ***
 
