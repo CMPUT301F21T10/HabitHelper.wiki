@@ -17,7 +17,7 @@ US 01.04.01
 As a doer, I want to edit the details of a habit of mine.
 
 US 01.05.01
-As a doer, I want to delete a habit of mine.
+As a doer, I want to delete a habit of mine, and any corresponding habit events.
 
 US 01.06.01
 As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.
