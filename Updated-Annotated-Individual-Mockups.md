@@ -112,6 +112,7 @@ As a doer, I want to grant or deny another doer permission to follow all my publ
 ![Accepting or Declining](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedFriendsMockups/Annotated%20AcceptDecline.PNG)
 
 US 05.03.01 [updated]
-As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.
+As a doer, I want to view the public habits and visual indicators of the other doers I am granted 
+to follow.
 ![Viewing habits and unfollow](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedFriendsMockups/Annotated%20Unfollow.PNG)
 
