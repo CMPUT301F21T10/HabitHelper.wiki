@@ -58,7 +58,30 @@ As a doer, I want for each habit on the list, a visual indicator to show how clo
 ![viewHabits](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/ListOfHabits.png)
 
 
+***
+
 ## Habit Events
+
+US 02.01.01
+As a doer, I want to denote a habit event when I have done a habit as planned.
+
+US 02.03.01
+As a doer, I want a habit event to have an optional photograph to record what happened.
+
+![HabitEvents1](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/HabitEventDetails1.png)
+
+![HabitEvents2](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/HabitEvent2.png)
+
+
+US 06.01.01
+As a doer, I want to a habit event to have an optional location to record where it happened.
+
+![LocationPicker1](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/Geolocation1.png)
+![LocationPicker2](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/Geolocation2.png)
+
+![HabitEvents3](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/HabitEvent3.png)
+![HabitEvents4](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/HabitEvent4.png)
+
 ### View/Edit/Delete a habit event
 US 02.04.01
 As a doer, I want to view a given habit event and all its available details.
