@@ -56,3 +56,15 @@ As a doer, I want to see a list of all my habits.
 US 01.09.01
 As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.
 ![viewHabits](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/ListOfHabits.png)
+
+
+## Habit Events
+### View/Edit/Delete a habit event
+US 02.04.01
+As a doer, I want to view a given habit event and all its available details.
+
+US 02.05.01
+As a doer, I want to edit the details of a habit event of mine.
+
+US 02.06.01
+As a doer, I want to delete a habit event of mine.
