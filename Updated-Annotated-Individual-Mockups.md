@@ -104,10 +104,13 @@ As a doer, I want to delete a habit event of mine.
 
 US 05.01.01
 As a doer, I want to ask another doer to follow all their public habits.
+![Asking for permission](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedFriendsMockups/Annotated%20Send%20Request.PNG)
 
-US 05.02.01 [updated]
+US 05.02.01
 As a doer, I want to grant or deny another doer permission to follow all my public habits.
+![Accepting or Declining](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedFriendsMockups/Annotated%20AcceptDecline.PNG)
 
 US 05.03.01 [updated]
 As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.
+![Viewing habits and unfollow](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedFriendsMockups/Annotated%20Unfollow.PNG)
 
