@@ -100,3 +100,14 @@ As a doer, I want to delete a habit event of mine.
 #### View location of habit event:
 ![habitEventLocation](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/habitEventLocation.jpg)
 
+## Habit Following and Sharing
+
+US 05.01.01
+As a doer, I want to ask another doer to follow all their public habits.
+
+US 05.02.01 [updated]
+As a doer, I want to grant or deny another doer permission to follow all my public habits.
+
+US 05.03.01 [updated]
+As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.
+
