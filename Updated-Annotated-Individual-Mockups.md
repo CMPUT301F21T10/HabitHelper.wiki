@@ -26,4 +26,10 @@ As a doer, I want a habit title to be up to 20 characters and habit reason to be
 
 Edited the habit details:
 ![edited_habit](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/editedHabit.jpg)
-***
+
+
+### View list of today's habits
+US 01.07.01
+As a doer, I want to see what habits I need to do today.
+
+![TodayHabits](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/todayHabits.jpg)
