@@ -91,3 +91,12 @@ As a doer, I want to edit the details of a habit event of mine.
 
 US 02.06.01
 As a doer, I want to delete a habit event of mine.
+
+![viewHabitEvent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/viewHabitEvent.png)
+
+#### Edited habit event:
+![editedHabitEvent](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/editedHabitEvent.jpg)
+
+#### View location of habit event:
+![habitEventLocation](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/habitEventLocation.jpg)
+
