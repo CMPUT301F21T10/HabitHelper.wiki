@@ -104,6 +104,7 @@ As a doer, I want to delete a habit event of mine.
 
 US 05.01.01
 As a doer, I want to ask another doer to follow all their public habits.
+![Main Friends Page](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedFriendsMockups/Annotated%20Adding%20Friends.PNG)
 ![Asking for permission](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedFriendsMockups/Annotated%20Send%20Request.PNG)
 
 US 05.02.01
