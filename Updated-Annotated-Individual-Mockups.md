@@ -9,6 +9,8 @@ US 01.02.01 As a doer, I want a habit to have a plan for what days of the week i
 ![createHabit2](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/CreateHabit2.png)
 
 
+
+
 ### View/Edit habit mockups
 US 01.03.01
 As a doer, I want to view a given habit and its details.
@@ -22,6 +24,7 @@ As a doer, I want to delete a habit of mine, and any corresponding habit events.
 US 01.06.01
 As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.
 
+
 ![viewHabit_annotated](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/viewhabit_annotated.png)
 
 Edited the habit details:
@@ -33,3 +36,11 @@ US 01.07.01
 As a doer, I want to see what habits I need to do today.
 
 ![TodayHabits](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/todayHabits.jpg)
+
+### Home Screen mockup:
+US 01.08.01
+As a doer, I want to see a list of all my habits.
+
+US 01.09.01
+As a doer, I want for each habit on the list, a visual indicator to show how closely I am following its plan over time.
+![viewHabits](https://github.com/CMPUT301F21T10/HabitHelper/blob/main/Mockups/UpdatedIndividualMockups/ListOfHabits.png)
